@@ -268,7 +268,7 @@
             <img src="founder.jpg" alt="Abhishek Sir - Founder" class="founder-img">
             <div class="founder-info">
                 <h3>Abhishek Sir</h3>
-                <h4>Founder & Lead Physics Faculty</h4>
+                <h4>Founder & Lead Mathematics Faculty</h4>
                 <p>Dedicated to simplifying competitive physics for JEE Main & Advanced aspirants. With years of coaching experience, Abhishek Sir specializes in graphical analysis, conceptual problem solving, and systematic study strategies.</p>
             </div>
         </div>
